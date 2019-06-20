@@ -110,7 +110,7 @@ Observable<BaseResponse<ArticleListData>> getCollectList(@Path("page") int page)
 ```
 @Query
 
-URL问号后面的参数
+query：中文翻译是疑问、问好，URL问号后面的参数
 
 /**
 * https://www.wanandroid.com/project/list/1/json?cid=294
