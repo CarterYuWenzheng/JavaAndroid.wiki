@@ -1,6 +1,6 @@
 
 
-一、四个基本概念
+**一、四个基本概念**
   
   1.Observable：被观察者，决定什么时候触发事件，以及触发什么样的事件；
   
@@ -10,7 +10,7 @@
   
   4.事件 ：  包括onNext()、onCompleted()、onError()等；
   
-二、创建Observable
+**二、创建Observable**
 
   ```java
   Observable<String> mObservable = Observable.create(new Observable.OnSubscribe<String>() {
@@ -22,11 +22,11 @@
         });
   ```
 
-三、订阅动作
+**三、订阅动作**
 
   1.`observable.subscribe(observer);` 或 `onservable.subscribe(subscriber);`
   
-四、其他概念
+**四、其他概念**
 
   1.Schedulers ：调度
   
