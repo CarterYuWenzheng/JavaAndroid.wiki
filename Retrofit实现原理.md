@@ -1,6 +1,10 @@
 # Retrofit注解类型
 ***
 
+[参考一](https://blog.csdn.net/weixin_36709064/article/details/82468549)
+
+[参考二](https://www.cnblogs.com/ut2016-progam/p/5687798.html)
+
 **请求类**
 ```
 @GET、@POST、@PUT、@DELETE、@PATCH、@HEAD、@OPTIONS、@HTTP
