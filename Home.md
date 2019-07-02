@@ -2,6 +2,7 @@
 **目录：**
 ***
 
+[Android矢量图(vector_xml)](https://github.com/CarterYuWenzheng/JavaAndroid/wiki/Android%E7%9F%A2%E9%87%8F%E5%9B%BE%EF%BC%88vector_xml%EF%BC%89)
 
 [EventBus 使用三步讲解
 ](https://github.com/CarterYuWenzheng/JavaAndroid/wiki/EventBus-%E4%BD%BF%E7%94%A8%E4%B8%89%E6%AD%A5%E8%AE%B2%E8%A7%A3)
